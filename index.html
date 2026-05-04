@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pandey"s Home Kitchen</title>
+  <style>
+   body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background-color: #f9fafb;
+  color: #333;
+}
+    header {
+  background: linear-gradient(to right, #ff7043, #ffab91);
+  color: white;
+  padding: 25px;
+}
+nav {
+  background-color: white;
+  padding: 12px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav a {
+  color: #333;
+  margin: 15px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #ff7043;
+}
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #777;
+}
+    
+    .menu {
+      padding: 20px;
+    }
+    .menu h2 {
+      text-align: center;
+    }
+    .menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+#about {
+  padding: 30px;
+  text-align: center;
+}
+    
+.item {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.item:hover {
+  transform: translateY(-8px);
+}
+    .contact {
+      background-color: #ffe0b2;
+      padding: 20px;
+      text-align: center;
+    }
+    footer {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+    .item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.item {
+  background: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 15px;
+  width: 220px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.item:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+html {
+  scroll-behavior: smooth;
+}
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.popup-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.popup-content button {
+  background-color: #ff7043;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.order-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.order-btn:hover {
+  background-color: #218838;
+}
+#about {
+  padding: 40px;
+  background-color: #fff3e0;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 15px;
+}
+* {
+  transition: all 0.2s ease-in-out;
+}
+#contact {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #f1f8f6;
+}
+
+#contact input,
+#contact textarea {
+  width: 80%;
+  max-width: 600px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.contact-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.contact-btn:hover {
+  background-color: #218838;
+}
+.call-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.call-btn:hover {
+  background-color: #73556e;
+}
+.search-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 20px;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #28a745;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background-color: #218838;
+}
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Pandey's Home Kitchen</h1>
+  <p>Delicious Homemade Food with Love ❤️</p>
+</header>
+
+<nav>
+  <a href="#Home">Home</a>
+  <a href="#about">About US</a>
+ <a href="#Menu">Menu</a>
+  <a href="#contact">Contact</a>
+  
+</nav>
+
+<div class="hero" id="Home">
+  <h2>Fresh • Healthy • Homemade</h2>
+  <p>Order tasty home-cooked meals made with care.</p>
+</div>
+
+<section id="about">
+    <div class="about-container">
+  
+  <div class="about-text">
+    <h2>About Us</h2>
+    <p>
+      Welcome to <b>Sabina's Home Kitchen</b>, where every meal is prepared with love and care.
+      We specialize in fresh, healthy, and homemade vegetarian dishes made using high-quality ingredients.
+    </p>
+  
+    <p>
+      Our mission is to provide delicious home-cooked food that reminds you of family meals.
+      Whether it's a simple lunch or a special dinner, we ensure taste, hygiene, and satisfaction in every bite.
+    </p>
+  
+    <p>
+      Thank you for supporting our small home-based business ❤️
+    </p>
+  </div>
+  
+  <div class="about-image">
+    <img src="images/kitchen.jpg" alt="Home Kitchen">
+  </div>
+  ```
+  
+    </div>
+  </section>
+  
+ <!---Search bar-->
+
+ <<div class="search-box">
+  <input 
+    type="text" 
+    id="search" 
+    placeholder="Search food..."
+    onkeyup="searchFood()">
+
+<button onclick="searchFood()">🔍</button>
+
+</div>
+
+
+
+  <!--Menu-->
+
+<section class="menu" id="Menu">
+  <h2>Our Menu</h2>
+  <div class="menu-items">
+    <p id="order-message"></p>
+
+<div class="item">
+    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950" alt="Veg Thali">
+  <h3>Veg Thali</h3>
+  <p>$10</p>
+  <button class="order-btn" onclick="orderFood('Veg Thali')">Order Now</button>
+
+</div>
+
+<div class="item">
+    <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398" alt="Paneer Curry">
+  <h3>Paneer Curry</h3>
+  <p>$8</p>
+  <button class="order-btn" onclick="orderFood('Panner Curry')">Order Now</button>
+
+</div>
+
+<div class="item">
+    <img src="images/Chapati_set.jpg" alt="Chapati Set">
+  <h3>Chapati Set</h3>
+  <p>$5</p>
+  <button class="order-btn" onclick="orderFood('Chapati Set')">Order Now</button>
+
+</div>
+
+<div class="item">
+    <img src="images/Sweet dish.jpg" alt="Sweet Dish">
+  <h3>Sweet Dish</h3>
+  <p>$4</p>
+  <button class="order-btn" onclick="orderFood('Sweet Dish')">Order Now</button>
+
+</div>
+
+
+  
+  <div class="item">
+   
+    <img src="https://images.unsplash.com/photo-1626804475297-41608ea09aeb" alt="Momo">
+      <h3>Chowmein</h3>
+      <p>$15</p>
+      <button class="order-btn" onclick="orderFood('Chowmein')">Order Now</button>
+
+    </div>
+ 
+```
+
+  </div>
+</section>
+<!--Contact form-->
+<section id="contact">
+    <h2>Contact Us</h2>
+   <form onsubmit="submitForm(event)">
+      <input type="text" id="name" placeholder="Your Name" required><br><br>
+  <input type="text" id="phone" placeholder="Phone Number" required><br><br>
+  
+  <textarea id="message" placeholder="Your Message" required></textarea><br><br>
+  
+  <button type="submit" class="contact-btn">Send Message</button>
+   </form>
+  
+    <p id="form-message"></p>
+  </section>
+
+
+  <footer>
+    <h3>Contact Info</h3>
+  
+    <p>📞 Phone:8162345678 </p>
+  
+    <!-- Call Now Button -->
+  
+    <a href="tel:8162345678">
+      <button class="call-btn">📞 Call Now</button>
+    </a>
+  
+    <p>
+      📧 Email:
+      <a href="mailto:sabinakitchen@gmail.com">sabinakitchen@gmail.com</a>
+    </p>
+  
+    <p>📍 Location: Texas, USA</p>
+   
+    </div>
+    
+    
+  </footer>
+  
+<script>
+    function orderFood(itemName) {
+      document.getElementById("popup").style.display = "block";
+      document.getElementById("popup-text").innerText =
+        "✅ Your order for " + itemName + " has been placed!";
+    }
+  
+    function closePopup() {
+      document.getElementById("popup").style.display = "none";
+    }
+  </script>
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <h2 id="popup-text">Order placed!</h2>
+      <button onclick="closePopup()">Close</button>
+    </div>
+  </div>
+  <!---for contact form-->
+  <script>
+    function submitForm(event) {
+      event.preventDefault();
+  
+      let name = document.getElementById("name").value;
+  
+      document.getElementById("form-message").innerText =
+        "✅ Thank you " + name + "! Your message has been sent.";
+  
+      document.querySelector("form").reset();
+    }
+  </script>
+
+  <!--for search food-->
+  <script>
+    function searchFood() {
+      let input = document.getElementById("search").value.toLowerCase();
+      let items = document.querySelectorAll(".item");
+    
+      items.forEach(function(item) {
+        let name = item.querySelector("h3").innerText.toLowerCase();
+    
+        if (name.includes(input)) {
+          item.style.display = "block";
+        } else {
+          item.style.display = "none";
+        }
+      });
+    }
+    </script>
+
+</body>
+</html>
